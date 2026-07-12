@@ -1,6 +1,6 @@
 <div align="center">
 
-![HoodSIM](./brand/banner-1500x500.jpeg)
+![HoodSIM](./brand/banner-1500x500.png)
 
 # HoodSIM
 
